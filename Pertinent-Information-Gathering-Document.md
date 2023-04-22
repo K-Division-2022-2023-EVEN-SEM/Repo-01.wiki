@@ -1,4 +1,4 @@
-|S.no| Components used |Mechanism| Links|
+|Sl. No.| Components or Parts used |Mechanism/working Principle Identified| Links|
 |----|-----------------------|---------|------|
 |1|D C motor |Converts electrical energy to mechanical| https://youtu.be/U0AQhhNjosY|
 |2|Wood support| Push the handle |https://youtu.be/fxtNLfFx5cM|
