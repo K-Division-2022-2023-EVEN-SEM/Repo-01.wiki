@@ -4,29 +4,40 @@ A portable vegetable cutter and slicer which is automatic.
 ## Question and answer:
 
 
-TEAM Number - 01 |   |   |   |   |   |   |   |   |  
--- | -- | -- | -- | -- | -- | -- | -- | -- | --
-  |   |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |   |   |   |  
-  | Questions | Answers | Objective | Function | Constraint |   |   |   |   |  
-1 | What should be the size of cutter? | Should consume less space | TRUE |   |   |   |   |   |   |  
-2 | What is the budget? | Less than 3500 |   |   | TRUE |   |   |   |   |  
-3 | What should be the weight of the cutter? | Less than 3kg |   |   | TRUE |   |   |   |   |  
-4 | Do you want the cutter for soft or hard vegetables? | Both | TRUE |   |   |   |   |   |   |  
-5 | How much time do you prefer for cutting the vegetables? | Less than 2 mins |   |   | TRUE |   |   |   |   |  
-6 | Should the machine be portable? | Yes | TRUE |   |   |   |   |   |   |  
-7 | What must be the durability of the machine? | Long lasting | TRUE |   |   |   |   |   |   |  
-8 | Should the machine be automatic or semiautomatic ? | Automatic | TRUE |   |   |   |   |   |   |  
-9 | What must be the number of blades? | 4 |   |   | TRUE |   |   |   |   |  
-10 | What kind of blades do you prefer? | Thick and sharp | TRUE |   |   |   |   |   |   |  
-11 | What must be the mode of cutting? | Slices |   | TRUE |   |   |   |   |   |  
-12 | Should it be user friendly? | yes | TRUE |   |   |   |   |   |   |  
-13 | What must be material of the blade? | Stainless steel | TRUE |   |   |   |   |   |   |  
-14 | Should it clean residues after use ? | Yes |   | TRUE |   |   |   |   |   |  
-15 | Should it store the vegetables after cutting? | Yes | TRUE |   |   |   |   |   |   |  
-16 | Should it clean vegetable before cutting ? | Yes | TRUE |   |   |   |   |   |   |  
-17 | Should it peel the vegetables before cutting ? | Yes |   | TRUE |   |   |   |   |   |  
- 
+TEAM Number - 01 |   |   |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | -- | -- | --
+  |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |   |   |  
+  | Questions | Answers | Objective | Function | Constraint |   |   |   |  
+1 | What should be the size of cutter? | Should consume less space | TRUE |   |   |   |   |   |  
+2 | What is the budget? | Budget is less than 4000 |   |   | TRUE |   |   |   |  
+3 | What should be the weight of the cutter? | Weight should be less than 3kg |   |   | TRUE |   |   |   |  
+4 | Do you want the cutter for soft or hard vegetables? | Should cut hard and soft vegetables | TRUE |   |   |   |   |   |  
+5 | How much time do you prefer for cutting the vegetables? | Should take less than 2 mins to cut 1 vegetable |   |   | TRUE |   |   |   |  
+6 | Should the machine be portable? | It should be portable | TRUE |   |   |   |   |   |  
+7 | What must be the durability of the machine? | It should be long lasting | TRUE |   |   |   |   |   |  
+8 | Should the machine be automatic or semiautomatic ? | It should be automatic | TRUE |   |   |   |   |   |  
+9 | What must be the number of blades? | It should have at least 2 types of blade |   |   | TRUE |   |   |   |  
+10 | What kind of blades do you prefer? | Blades should be thick and sharp | TRUE |   |   |   |   |   |  
+11 | What must be the mode of cutting? | it should cut slices of vegetables and also grate |   | TRUE |   |   |   |   |  
+12 | Should it be user friendly? | It should be user friendly | TRUE |   |   |   |   |   |   
+13 | Should it clean residues after use ? | It should clean residue after cutting |   | TRUE |   |   |   |   |  
+14 | Should it store the vegetables after cutting? | It should store the vegetables after cutting | TRUE |   |   |   |   |   |  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ## Basic survey and requirements:
