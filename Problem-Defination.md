@@ -26,9 +26,7 @@ TEAM Number - 01 |   |   |   |   |   |   |   |   |  
 15 | Should it store the vegetables after cutting? | Yes | TRUE |   |   |   |   |   |   |  
 16 | Should it clean vegetable before cutting ? | Yes | TRUE |   |   |   |   |   |   |  
 17 | Should it peel the vegetables before cutting ? | Yes |   | TRUE |   |   |   |   |   |  
-18 |   |   |   |   |   |   |   |   |   |  
-19 |   |   |   |   |   |   |   |   |   |  
-20 |   |   |   |   |   |   |   |   |   |  
+ 
 
 
 ## Basic survey and requirements:
