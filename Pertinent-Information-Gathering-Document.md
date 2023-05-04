@@ -8,3 +8,4 @@
 |6|Vegetable pusher|A horizontal motion of pusher helps vegetable move towards the cutting blades.|https://youtu.be/r-3zWWKJkBQ|
 |7|1. Plastic box 2. 12v 775 dc motor 3. Dc socket 4. On off switch | Rotatory motion of blade through DC Motor| https://youtu.be/6tf7cmFUMIY|
 |8| Motors | Electric motors that Power the blades | https://youtu.be/tdgkYuZ9GOY
+|9| Conveyer belt | Pushers that help to push the vegetables towards the blades. | https://youtu.be/4fxgB10ZdxU
