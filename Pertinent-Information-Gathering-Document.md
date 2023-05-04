@@ -6,3 +6,4 @@
 |4|Blade |The blade is typically powered by an electric motor that rotates it at a high speed.|https://youtu.be/tK8T8axlb5g|
 |5| Vegetable feeder pipe| As motor starts , cutter mounted wheel rotates and cutting of vegetables is done.|https://youtu.be/-2AEi6a60oU
 |6|Vegetable pusher|A horizontal motion of pusher helps vegetable move towards the cutting blades.|https://youtu.be/r-3zWWKJkBQ|
+|7|1. Plastic box 2. 12v 775 dc motor 3. Dc socket 4. On off switch | Rotatory motion of blade through DC | https://youtu.be/6tf7cmFUMIY|
