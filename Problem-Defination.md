@@ -81,10 +81,16 @@ Design a automatic portable vegetable cutter which costs less than 4000rs and sh
 
 |Sno|Functions|
 |---|---------|
-|1|it should cut slices of vegetables and also grate |
-|2|It should clean residue after cutting|
+|1|It should cut slices of vegetables  |
+|2|It should hold the vegetables|
 |3|It should indicate after the process is complete|
 |4|It should sense the vegetables|
+|5|Speed regulation|
+
+### Problem definition version 1.3
+Design a automatic portable vegetable cutter machine,which is able to do accurate and hyginic chopping process and should be user friendly.Machine must occupy 
+less space,should be able to chop at least two vegetables per minute,budget to build must not exceed Rs4000 and it should work for 3hours continuosly .Machine should 
+sense vegetables before slicing and should be able to regulate the speed .Machine should also store the vegetables after cutting and indicate after the process completion.
 
 
 
