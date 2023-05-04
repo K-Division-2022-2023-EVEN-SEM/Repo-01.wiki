@@ -40,7 +40,7 @@ TEAM Number - 01 |   |   |   |   |   |   |   |  
 
 
 
-## Basic survey and requirements:
+##  1.2 Basic survey and requirements:
 
 
 
@@ -48,7 +48,7 @@ TEAM Number - 01 |   |   |   |   |   |   |   |  
 
 
 
-## Identifying client's objective:
+## 1.3 Identifying client's objective:
 |Sno|Objectives|
 |---|----------|
 |1|Should consume less space |
@@ -64,7 +64,7 @@ TEAM Number - 01 |   |   |   |   |   |   |   |  
 Design a automatic vegetable cutter which has sharp blades which should cut hard and soft vegetables ,should be user friendly ,long lasting and portable ,should consumes less space and should store vegetables after cutting.
 
 
-## Identify constraints
+## 1.4 Identify constraints
 
 |Sno|Constraints|
 |---|-----------|
@@ -77,7 +77,7 @@ Design a automatic vegetable cutter which has sharp blades which should cut hard
 Design a automatic portable vegetable cutter which costs less than 4000rs and should weigh less than 3kg along with it should cut 1 vegetable less than 2mins and should have at least 2 types of blades
 
 
-## Establish function
+## 1.5 Establish function
 
 |Sno|Functions|
 |---|---------|
