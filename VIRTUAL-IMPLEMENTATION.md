@@ -34,7 +34,8 @@
 
 FLOW CHART
 
-![image](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-01/assets/131148722/09cf0c9b-8a95-4f8a-8146-e1cac937941d)
+![image](https://github.com/K-Division-2022-2023-EVEN-SEM/Repo-01/assets/131148722/27685333-4161-4c6e-9cc1-3b88d7fd059a)
+
 
 
 CIRCUIT DIAGRAM
